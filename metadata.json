@@ -1,0 +1,7 @@
+{
+  "name": "Grace - Divine Dining",
+  "description": "A sophisticated and elegant restaurant landing page featuring a digital menu, reservation system, and blog section, built with a refined aesthetic and mobile-first design.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
